@@ -25,6 +25,11 @@ TÖLUR GREINARINNAR Í HNOTSKURN
   +19%, Norðurlönd í ESB +27%; mælikvarði Áfram Íslands framlengdur til
   aldamóta sýnir +98%.
 
+  Reiknuð húsaleiga — liðurinn sem samræmda vísitala neysluverðs (SVN)
+  sleppir — nam um 15,6% af allri einkaneyslu árið 2025 samkvæmt
+  bráðabirgðatölum Hagstofunnar (THJ02103); hlutfallið hefur verið
+  14-16% undanfarin ár.
+
 INNIHALD
 
   run_all.m             Heildarkeyrslan: endurgerir allt úr frystu gögnunum.

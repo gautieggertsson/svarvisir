@@ -5,6 +5,7 @@
 %   nidurstodur/kaupmattur_2007.csv         Mynd 2: árlegar raðir, 2007 = 100
 %   nidurstodur/kaupmattur_2000.csv         Mynd 3: sömu raðir, 2000 = 100
 %   nidurstodur/hagvoxtur.csv               10 ára hagvöxtur, heild og á mann, röðun
+%   nidurstodur/reiknud_husaleiga.csv       hlutfall reiknaðrar húsaleigu af einkaneyslu
 %   nidurstodur/utreikningar.txt            hver tala gagnaskrárinnar: reiknað gildi
 %                                           á móti grein, vikmörk og OK/FRÁVIK
 % Norðurlönd í ESB eru alls staðar Danmörk, Svíþjóð og Finnland, vegin með
@@ -131,6 +132,20 @@ R = bera(R, "K02b", "hagvöxtur á mann ESB 2016-2025, %/ári", q10, 1.39, 0.005
 R = bera(R, "K03",  "sæti ÍS í hagvexti á mann (af 28)", find(P.kodi == "IS"), 23, 0);
 R = skra(R, "K08", "um fjórðungur útgjalda heimila er húsnæði", ...
     "vogtöflur VNV, sjá ADFERDIR.pdf", "vogtöflur VNV, sjá ADFERDIR.pdf");
+
+%% ---- Reiknuð húsaleiga: hlutfall af allri einkaneyslu (THJ02103) ----
+% liðurinn sem SVN sleppir: 04.2 Reiknuð húsaleiga sem hlutfall af
+% einkaneyslu alls (S14+S15), verðlag hvers árs; 2023-2025 bráðabirgðatölur
+[th, rh] = arleg(T, "reiknud_husaleiga", "IS");
+[ta, ea] = arleg(T, "einkaneysla_alls", "IS");
+sam_h = intersect(th, ta);
+hlutf = 100 * rh(ismember(th, sam_h)) ./ ea(ismember(ta, sam_h));
+syna = ismember(sam_h, [2013, 2023, 2024, 2025]);
+M = table(sam_h(syna), round(hlutf(syna), 2), ...
+    'VariableNames', {'ar','hlutfall_af_einkaneyslu'});
+skrifa(M, fullfile(ut, 'reiknud_husaleiga.csv'));
+R = bera(R, "K10", "reiknuð húsaleiga (04.2) sem hlutfall af einkaneyslu 2025, %", ...
+    hlutf(sam_h == 2025), 15.6, 0.05);
 R = skra(R, "K09", "Gvæjana í 2. sæti (tilvitnun í samfélagsmiðlafærslu Konráðs)", ...
     "tilvitnun, ekki endurreiknað hér", "tilvitnun, ekki endurreiknað hér");
 

@@ -41,3 +41,9 @@ HAGSTOFA ÍSLANDS — https://px.hagstofa.is/pxis/api/v1/is/
       Efnahagur/visitolur/1_vnv/1_vnv/VIS01000.px — vísitala neysluverðs,
       mánaðarleg, grunnur maí 1988 = 100. Ársmeðaltal heilla ára er reiknað
       í byggja_gogn.m. Sótt 21.7.2026.
+  hagstofa_THJ02103_einkaneysla.json
+      Efnahagur/thjodhagsreikningar/einkaneysla/THJ02103.px — einkaneysla
+      1995–2025 eftir útgjaldaflokkum, verðlag hvers árs. Notað: liðurinn
+      04.2 Reiknuð húsaleiga (skipting 12) og Alls (skipting 0). Fyrirspurn:
+      Mælikvarði 0 og 1, Skipting 0/10/12/56, öll ár. Árgerð Hagstofunnar
+      3.9.2025; árin 2023–2025 eru bráðabirgðatölur. Sótt 30.7.2026.

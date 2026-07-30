@@ -1,7 +1,7 @@
 # Svar á Vísi: aðferðir og útreikningar
 
 **Höfundur:** Gauti B. Eggertsson.
-**Gögn sótt:** 12.–21. júlí 2026 (fryst afrit fylgja í `gogn/hra/`).
+**Gögn sótt:** 12.–30. júlí 2026 (fryst afrit fylgja í `gogn/hra/`).
 **Efni:** Nákvæm lýsing á gögnum og útreikningum að baki myndunum þremur og
 hverri tölu í svargrein höfundar á Vísi (júlí 2026), ásamt Matlab-kóða sem
 endurgerir allt með einni skipun (`run_all`). Skjalið byggir á aðferðaskjali
@@ -25,7 +25,8 @@ stöðunni OK eða FRÁVIK. Yfirlit:
 | +3 % / +15 % / +12 % (2007–2025; nmgr.: +63 %, +6 %) | Mynd 2 | `kaupmattur_2007.csv` |
 | +24 % / +19 % / +27 % (2000–2025; mælikvarði ÁÍ framlengdur +98 %; nmgr.: +26 %) | Mynd 3 | `kaupmattur_2000.csv` |
 | „heldur hægar en á Norðurlöndunum … aðeins hraðar en í ESB í heild“ | meginmál | sama |
-| „um fjórðungur kostnaðar heimila er húsnæðiskostnaður“ | kafli um kaupmátt | heimildartilvísun (kafli 4.4) |
+| „um fjórðungur kostnaðar heimila er húsnæðiskostnaður“ | kafli um kaupmátt | heimildartilvísun (kafli 4.5) |
+| reiknuð húsaleiga (04.2) um 15,6 % af einkaneyslu 2025 | kafli um kaupmátt (verðvísitölur) | `reiknud_husaleiga.csv` (kafli 4.4) |
 | Gvæjana í 2. sæti | kafli Chutzpa | bein tilvitnun, ekki endurreiknuð |
 
 ## 2. Hagvöxtur og hagvöxtur á mann
@@ -84,7 +85,9 @@ Valið á hverjum lið fylgir röksemdafærslu greinarinnar um hvað þurfi til
 að mæla kaupmátt:
 
 1. **Verðvísitala sem tekur húsnæðiskostnað með.** Um fjórðungur
-   útgjalda heimila er húsnæðiskostnaður (kafli 4.4). Verðvísitala
+   útgjalda heimila er húsnæðiskostnaður (kafli 4.5), og liðurinn sem
+   SVN sleppir — reiknuð húsaleiga — er einn og sér um 15,6 % af allri
+   einkaneyslu (kafli 4.4). Verðvísitala
    einkaneyslu í þjóðhagsreikningum telur húsnæðisþjónustu eigenda með
    sem reiknaða húsaleigu, og umgjörðin um matið er samræmd og lögbundin
    á ESB-vísu (ESA 2010 og reglugerð (EB) nr. 1722/2005); hún er því
@@ -168,7 +171,22 @@ neðanmálsgrein mynda 2 og 3, til glöggvunar, og leiðir til sömu
 niðurstöðu: hún gæfi Íslandi +6 % frá 2007 og +26 % frá 2000, í stað
 +3 % og +24 %. Ársmeðaltal mánaðartalna heilla ára er notað.
 
-### 4.4 Vægi húsnæðis í útgjöldum heimila
+### 4.4 Reiknuð húsaleiga — liðurinn sem SVN sleppir
+
+Liðurinn sem SVN undanskilur er húsnæðisþjónusta þeirra sem búa í eigin
+húsnæði — í einkaneyslu þjóðhagsreikninga heitir hann *04.2 Reiknuð
+húsaleiga*. Samkvæmt einkaneyslutöflu Hagstofunnar (THJ02103, verðlag
+hvers árs) nam sá liður **um 15,6 % af allri einkaneyslu árið 2025**
+(bráðabirgðatölur; hlutfallið hefur verið á bilinu 14–16 % undanfarin ár:
+14,4 % árið 2013, 14,3 % árið 2023, 15,2 % árið 2024). Nefnarinn, *Alls*,
+er einkaneysla heimila og samtaka sem þjóna heimilum — sama
+einkaneysluhugtak og liggur að baki verðvísitölu einkaneyslu í kafla 4.2.
+Athugið að þetta er ekki allur húsnæðisflokkurinn 04 (sem einnig telur
+greidda húsaleigu, viðhald, rafmagn og hita og er allur inni í SVN nema
+04.2), heldur aðeins reiknaða húsaleigan sjálf. Útreikningurinn er í
+`nidurstodur/reiknud_husaleiga.csv`.
+
+### 4.5 Vægi húsnæðis í útgjöldum heimila
 
 Fullyrðing greinarinnar um að um fjórðungur kostnaðar heimila sé
 húsnæðiskostnaður styðst við vogtöflur Hagstofunnar: húsnæðisliður
@@ -222,6 +240,7 @@ landakóða ESB-ríkjanna 27 í hagvaxtarröðunum). Útgáfur: þjóðhagsreikn
 | efni | tafla | slóð töflu |
 |---|---|---|
 | vísitala neysluverðs, mánaðarleg | VIS01000 | `Efnahagur/visitolur/1_vnv/1_vnv/VIS01000.px` |
+| einkaneysla eftir útgjaldaflokkum | THJ02103 | `Efnahagur/thjodhagsreikningar/einkaneysla/THJ02103.px` |
 
 ## 7. Frysta gagnataflan gogn/gogn.csv
 
@@ -241,6 +260,8 @@ Breyturnar eru:
 | `einkaneysluverd` | A | verðvísitala einkaneyslu (P31_S14_S15), 2015 = 100 |
 | `svn_arleg` | A | SVN, ársmeðaltal, 2015 = 100 |
 | `vnv_medaltal_manada` | A | íslensk VNV, ársmeðaltal mánaðartalna heilla ára, maí 1988 = 100 |
+| `reiknud_husaleiga` | A | einkaneysluliðurinn 04.2 Reiknuð húsaleiga (aðeins IS), m.kr. á verðlagi hvers árs |
+| `einkaneysla_alls` | A | einkaneysla alls, S14+S15 (aðeins IS), sama eining |
 | `hagvoxtur` | A | hagvöxtur, % frá fyrra ári (ESB-27 + IS + EU27_2020) |
 | `hagvoxtur_a_mann` | A | hagvöxtur á mann, % frá fyrra ári (sömu svæði) |
 

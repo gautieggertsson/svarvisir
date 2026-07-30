@@ -48,6 +48,16 @@ for i = 1:height(V); U(end+1, :) = {V.geo(i), "A", V.time(i), "hagvoxtur", V.gil
 W = afkoda_jsonstat(fileread(fullfile(hra, 'eurostat_nama_10_pc_voxtur.json'), 'Encoding', 'UTF-8'));
 for i = 1:height(W); U(end+1, :) = {W.geo(i), "A", W.time(i), "hagvoxtur_a_mann", W.gildi(i)}; end
 
+%% ---- Hagstofa: einkaneysla eftir útgjaldaflokkum (THJ02103) ----
+% reiknuð húsaleiga (04.2, skipting 12) og einkaneysla alls (skipting 0),
+% verðlag hvers árs (mælikvarði 0)
+N = afkoda_jsonstat(fileread(fullfile(hra, 'hagstofa_THJ02103_einkaneysla.json'), 'Encoding', 'UTF-8'));
+N = N(N.("Mælikvarði") == "0", :);
+h = N(N.("Skipting") == "12", :);
+a = N(N.("Skipting") == "0", :);
+for i = 1:height(h); U(end+1, :) = {"IS", "A", h.("Ár")(i), "reiknud_husaleiga", h.gildi(i)}; end
+for i = 1:height(a); U(end+1, :) = {"IS", "A", a.("Ár")(i), "einkaneysla_alls", a.gildi(i)}; end
+
 %% ---- Hagstofa: VNV, mánaðarleg (fyrir neðanmálsgreinar myndanna) ----
 % ársmeðaltal heilla ára — sama viðmiðun og í kaupmáttarpakkanum á
 % gautieggertsson.github.io/kaupmattur
