@@ -1,0 +1,89 @@
+<!doctype html><html lang="is"><head><meta charset="utf-8">
+<title>Svar á Vísi — gagnapakki</title>
+<style>
+:root { --blue:#1f5fa8; --red:#c00000; --grey:#555; }
+* { box-sizing:border-box; }
+body { font-family:Georgia,'Times New Roman',serif; margin:0; color:#222;
+       background:#f6f5f2; }
+header { background:var(--blue); color:#fff; padding:28px 8vw 22px; }
+header h1 { margin:0 0 6px; font-size:1.6em; font-weight:normal; }
+header p { margin:0; opacity:.85; font-size:.95em; }
+main { max-width:900px; margin:30px auto 60px; padding:0 20px; }
+.card { background:#fff; border:1px solid #ddd; border-radius:6px;
+        padding:22px 26px; margin-bottom:24px; }
+h2 { color:var(--blue); font-size:1.15em; border-bottom:1px solid #eee;
+     padding-bottom:6px; }
+table { border-collapse:collapse; width:100%; font-size:.9em;
+        font-family:Helvetica,Arial,sans-serif; }
+th, td { border:1px solid #ddd; padding:6px 9px; text-align:left; }
+th { background:#f0f3f8; }
+a { color:var(--blue); }
+code, pre { font-family:Menlo,monospace; font-size:.85em; background:#f4f4f4; }
+pre { padding:12px; overflow-x:auto; border:1px solid #e5e5e5; }
+img { max-width:100%; border:1px solid #ddd; }
+footer { text-align:center; color:#999; font-size:.8em; margin:40px 0; }
+</style></head><body>
+<header><h1>Svar á Vísi: myndirnar þrjár og tölur greinarinnar</h1>
+<p>Opinber gagna- og endurgerðarpakki · Gauti B. Eggertsson · júlí 2026</p></header>
+<main>
+<div class="card"><h2>Hvað er þetta?</h2>
+<p>Þessi pakki endurgerir <b>myndirnar þrjár og hverja tölu</b> í svargrein
+höfundar á Vísi (júlí 2026) úr frystum frumgögnum Eurostat og Hagstofu
+Íslands — með einni skipun í Matlab:</p>
+<pre>run_all</pre>
+<p>Keyrslan byggir gagnagrunninn (<code>gogn/gogn.csv</code>) úr frystu
+hráskránum, reiknar niðurstöðutöflurnar í <code>nidurstodur/</code>, teiknar
+myndirnar þrjár í <code>myndir/</code> og ber hverja tölu greinarinnar saman
+við endurreiknað gildi í <code>nidurstodur/utreikningar.txt</code> (staða OK
+eða FRÁVIK, sbr. kröfuskrána <code>krofuskra.csv</code>). Engin nettenging,
+engin gagnaöflun. Sjá <a href="LESTU_MIG.txt">LESTU_MIG.txt</a> og
+aðferðaskjalið <a href="ADFERDIR.pdf">ADFERDIR.pdf</a>.</p></div>
+
+<div class="card"><h2>Tölur greinarinnar í hnotskurn</h2>
+<table>
+<tr><th>Tala í grein</th><th>Endurreiknað</th><th>Heimild</th></tr>
+<tr><td>Hagvöxtur 2,9% ÍS / 1,6% ESB (tala greiningarinnar sem greinin vitnar í)</td><td>2,80 / 1,61</td><td>Eurostat nama_10_gdp</td></tr>
+<tr><td>Hagvöxtur á mann 0,86% ÍS / 1,39% ESB</td><td>0,86 / 1,39</td><td>Eurostat nama_10_pc</td></tr>
+<tr><td>Ísland í 23. sæti af 28 í hagvexti á mann</td><td>23. sæti</td><td>Eurostat nama_10_pc</td></tr>
+<tr><td>Mynd 1: 68% / 8% / 6% (2013–2025)</td><td>+67 / +8 / +6</td><td>Eurostat lc_lci_r2_q, prc_hicp_midx</td></tr>
+<tr><td>Mynd 2: +3% ÍS / +15% ESB / +12% Norðurlönd (2007–2025)</td><td>+3 / +15 / +12</td><td>Eurostat nama_10_gdp, nama_10_a10_e</td></tr>
+<tr><td>Mynd 3: +24% ÍS / +19% ESB / +27% Norðurlönd (2000–2025); mælikvarði ÁÍ framlengdur +98%</td><td>+24 / +19 / +27 / +98</td><td>sömu raðir</td></tr>
+</table></div>
+
+<div class="card"><h2>Myndirnar þrjár</h2>
+<p><b>Mynd 1:</b> kaupmáttur launa samkvæmt mælikvarða Áfram Íslands
+(LCI-launavísitala / samræmd vísitala neysluverðs), 1. ársfj. 2013 = 100.
+Norðurlönd í ESB: Danmörk, Svíþjóð og Finnland, vegin með fjölda launþega.</p>
+<p><img src="myndir/mynd1_kaupmattur_afram_island.png" alt="Mynd 1"></p>
+<p><b>Mynd 2:</b> kaupmáttur árslauna á hvern launþega, raunvirtur með
+einkaneysluverðvísitölu þjóðhagsreikninga (með húsnæði), 2007 = 100;
+mælikvarði Áfram Íslands sýndur til samanburðar.</p>
+<p><img src="myndir/mynd2_kaupmattur_2007.png" alt="Mynd 2"></p>
+<p><b>Mynd 3:</b> sami mælikvarði frá aldamótum, 2000 = 100; mælikvarði
+Áfram Íslands framlengdur til aldamóta.</p>
+<p><img src="myndir/mynd3_kaupmattur_2000.png" alt="Mynd 3"></p></div>
+
+<div class="card"><h2>Allar skrár</h2>
+<table>
+<tr><th colspan="2">Skjöl</th></tr>
+<tr><td><a href="LESTU_MIG.txt">LESTU_MIG.txt</a></td><td>Yfirlit og leiðbeiningar</td></tr>
+<tr><td><a href="ADFERDIR.pdf">ADFERDIR.pdf</a></td><td>Aðferðaskjalið: gögn, formúlur og forsendur hverrar myndar, vefslóðir (frumtexti í <a href="ADFERDIR.md">ADFERDIR.md</a>)</td></tr>
+<tr><td><a href="krofuskra.csv">krofuskra.csv</a></td><td>Kröfuskráin: hver tala greinarinnar með heimild og estimand</td></tr>
+<tr><td><a href="checksums_sha256.txt">checksums_sha256.txt</a></td><td>SHA-256-gátsummur allra skráa</td></tr>
+<tr><th colspan="2">Kóði (Matlab)</th></tr>
+<tr><td><a href="run_all.m">run_all.m</a></td><td>Heildarkeyrslan — ein skipun endurgerir allt</td></tr>
+<tr><td><a href="byggja_gogn.m">byggja_gogn.m</a></td><td>Fryst hrágögn → gogn/gogn.csv</td></tr>
+<tr><td><a href="reikna_nidurstodur.m">reikna_nidurstodur.m</a></td><td>Allir útreikningar → nidurstodur/ + utreikningar.txt (OK/FRÁVIK)</td></tr>
+<tr><td><a href="gera_myndir.m">gera_myndir.m</a></td><td>Teiknar myndirnar þrjár → myndir/</td></tr>
+<tr><td><a href="afkoda_jsonstat.m">afkoda_jsonstat.m</a></td><td>JSON-stat 2.0 afkóðarinn</td></tr>
+<tr><th colspan="2">Gögn og niðurstöður</th></tr>
+<tr><td><a href="gogn/gogn.csv">gogn/gogn.csv</a></td><td>Allur reiknigrunnurinn í einni langri töflu (svaedi;tidni;timabil;breyta;gildi)</td></tr>
+<tr><td><a href="gogn/hra/HEIMILDIR.txt">gogn/hra/</a></td><td>Fryst frumgögn með nákvæmum vefslóðum og sóknardagsetningum (HEIMILDIR.txt)</td></tr>
+<tr><td><a href="nidurstodur/utreikningar.txt">nidurstodur/utreikningar.txt</a></td><td>Hver tala greinarinnar: reiknað gildi, gildi í grein, vikmörk, OK/FRÁVIK</td></tr>
+<tr><td><a href="nidurstodur/">nidurstodur/</a></td><td>Gagnafylki myndanna (CSV)</td></tr>
+<tr><td><a href="myndir/">myndir/</a></td><td>Myndirnar þrjár (PNG, útkoma Matlab-keyrslunnar)</td></tr>
+</table></div>
+</main>
+<footer>Öll gögn frá Eurostat og Hagstofu Íslands, fryst í júlí 2026 ·
+SHA-256-gátsummur í checksums_sha256.txt</footer>
+</body></html>

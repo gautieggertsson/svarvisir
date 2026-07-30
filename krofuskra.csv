@@ -1,0 +1,14 @@
+nr;gildi_i_grein;stadur;lysing;gagnasafn_eda_heimild;estimand;tegund
+K01;2,9/1,6;kafli um hagvöxt;10 ára heildarhagvöxtur IS/ESB sem greinin vitnar í úr greiningu Áfram Íslands (endurreiknað 2,80/1,61);nama_10_gdp CLV_PCH_PRE;einfalt meðaltal árlegra vaxtarhlutfalla 2016-2025;tilvitnun_endurreiknud
+K02;0,86/1,39;kafli um hagvöxt;hagvöxtur á mann 2016-2025 IS/ESB, %/ári;nama_10_pc CLV_PCH_PRE_HAB;einfalt meðaltal árlegra vaxtarhlutfalla;reiknad
+K03;23. af 28;kafli um hagvöxt;sæti Íslands í 10 ára hagvexti á mann, raðað með ríkjum ESB;nama_10_pc;röðun ESB-27 + IS eftir meðaltali, jafntefli á landakóða;reiknad
+K04;68/8/6;meginmál og Mynd 1;kaupmáttarvöxtur 2013-2025: Ísland (birt tala; endurgerð +67)/ESB/Norðurlönd í ESB;lc_lci_r2_q D11 B-S SCA + prc_hicp_midx CP00;LCI/SVN, ársfjórðungsmeðaltal verðlags, 2013-Q1=100, lokagildi 2025-Q4;reiknad
+K05;+3/+15/+12;Mynd 2;kaupmáttur árslauna á launþega 2007-2025: Ísland/ESB/Norðurlönd í ESB;nama_10_gdp D11 CP_MNAC + nama_10_a10_e SAL_DC THS_PER + nama_10_gdp P31_S14_S15 PD15_NAC;laun á launþega / einkaneysluverðvísitala þjóðhagsreikninga, 2007=100;reiknad
+K05d;+63;Mynd 2 nmgr.;árleg nálgun þjóðhagsreikninga á +68%, 2013-2025;nama_10_gdp D1 + nama_10_a10_e THS_HW + prc_hicp_aind;D1 á vinnustund / SVN, hlutfall 2025/2013;reiknad
+K05e;+6;Mynd 2 nmgr.;Ísland m.v. vísitölu neysluverðs í stað einkaneysluverðs, 2007-2025;Hagstofa VIS01000;D11 á launþega / VNV (ársmeðaltal mánaða), 2007=100;reiknad
+K06;+24/+19/+27;Mynd 3;kaupmáttur árslauna á launþega 2000-2025: Ísland/ESB/Norðurlönd í ESB;sömu raðir og K05;sama regla, 2000=100;reiknad
+K06d;+26;Mynd 3 nmgr.;Ísland m.v. vísitölu neysluverðs, 2000-2025;Hagstofa VIS01000;D11 á launþega / VNV, 2000=100;reiknad
+K06e;+98;Mynd 3;mælikvarði Áfram Íslands (D1 á vinnustund / SVN) framlengdur til aldamóta (birt tala 2013-2025 er +68);nama_10_gdp D1 + nama_10_a10_e THS_HW + prc_hicp_aind;D1 á vinnustund / SVN, 2000=100, lokagildi 2025;reiknad
+K07;röðun;meginmál;„kaupmáttur á Íslandi hefur þróast heldur hægar en á Norðurlöndunum innan ESB … og aðeins hraðar en í ESB í heild" frá 2000;sömu raðir og K06;Norðurlönd > Ísland > ESB í lokagildum 2000=100;reiknad
+K08;um fjórðungur;kafli um kaupmátt;húsnæðisliður er um fjórðungur útgjalda heimila;vogtöflur VNV Hagstofunnar (sjá ADFERDIR.pdf);heimildartilvísun, ekki endurreiknuð hér;heimild
+K09;2. sæti;kafli Chutzpa;Gvæjana í 2. sæti í hagvexti á mann — bein tilvitnun í samfélagsmiðlafærslu Konráðs;samfélagsmiðlafærslan sem greinin vitnar í;ekki endurreiknað hér;tilvitnun

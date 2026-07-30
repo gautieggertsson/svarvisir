@@ -1,0 +1,43 @@
+FRYST FRUMGÖGN — UPPRUNI OG VEFSLÓÐIR
+
+Allar skrár í þessari möppu eru fryst niðurhöl frá opinberum frumheimildum,
+sótt í júlí 2026. Engin gögn voru slegin inn handvirkt. SHA-256-gátsummur
+allra skráa eru í checksums_sha256.txt í rót pakkans. Skrárnar með heitinu
+estat_*.csv eru á SDMX-CSV-sniði Eurostat (haus á fyrstu línu);
+eurostat_*.json-skrárnar eru á JSON-stat 2.0-sniði (afkóðaðar með
+afkoda_jsonstat.m); Hagstofuskráin er svar PxWeb-API-sins (px-JSON).
+
+EUROSTAT — https://ec.europa.eu/eurostat/api/dissemination/
+Grunnslóð API: .../statistics/1.0/data/<gagnasafn>?format=JSON&lang=EN
+Grunnslóð heildarniðurhals (SDMX-CSV): .../sdmx/2.1/data/<gagnasafn>?format=SDMX-CSV
+
+  estat_lc_lci_r2_q_{IS,EU27_2020,DK,SE,FI}.csv
+      lc_lci_r2_q — launakostnaðarvísitala (LCI), ársfjórðungsleg, 2020=100.
+      Notað: lcstruct=D11, nace_r2=B-S, s_adj=SCA, unit=I20. Sótt 21.7.2026.
+  estat_prc_hicp_midx_{IS,EU27_2020,DK,SE,FI}.csv
+      prc_hicp_midx — samræmd vísitala neysluverðs (SVN), mánaðarleg, 2015=100.
+      Notað: coicop=CP00, unit=I15. Sótt 21.7.2026.
+  estat_nama_10_gdp_laun.csv
+      nama_10_gdp — laun (D11) og launakostnaður (D1) á verðlagi hvers árs í
+      gjaldmiðli hvers lands (CP_MNAC) og verðvísitala einkaneyslu
+      (P31_S14_S15, PD15_NAC). Línusía (óbreyttar línur) úr frysta
+      heildarniðurhalinu frá 21.7.2026, löndin fimm.
+  estat_nama_10_a10_e_launthegar.csv
+      nama_10_a10_e — launþegar (SAL_DC): fjöldi (THS_PER) og vinnustundir
+      (THS_HW), nace_r2=TOTAL. Línusía úr heildarniðurhali 21.7.2026.
+  estat_prc_hicp_aind_cp00.csv
+      prc_hicp_aind — SVN, ársmeðaltal (INX_A_AVG, CP00). Línusía úr
+      heildarniðurhali 21.7.2026.
+  eurostat_nama_10_gdp_voxtur.json
+      nama_10_gdp — hagvöxtur, B1GQ, CLV_PCH_PRE (% frá fyrra ári),
+      ESB-ríkin 27 + Ísland + ESB-samtalan. Sótt 12.7.2026.
+  eurostat_nama_10_pc_voxtur.json
+      nama_10_pc — hagvöxtur á mann, B1GQ, CLV_PCH_PRE_HAB. Sótt 12.7.2026.
+
+HAGSTOFA ÍSLANDS — https://px.hagstofa.is/pxis/api/v1/is/
+(PxWeb-API, POST-fyrirspurn á töfluslóðina)
+
+  hagstofa_VIS01000_cpi.json
+      Efnahagur/visitolur/1_vnv/1_vnv/VIS01000.px — vísitala neysluverðs,
+      mánaðarleg, grunnur maí 1988 = 100. Ársmeðaltal heilla ára er reiknað
+      í byggja_gogn.m. Sótt 21.7.2026.
