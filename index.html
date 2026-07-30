@@ -35,7 +35,7 @@ höfundar á Vísi (júlí 2026) úr frystum frumgögnum Eurostat og Hagstofu
 hráskránum, reiknar niðurstöðutöflurnar í <code>nidurstodur/</code>, teiknar
 myndirnar þrjár í <code>myndir/</code> og ber hverja tölu greinarinnar saman
 við endurreiknað gildi í <code>nidurstodur/utreikningar.txt</code> (staða OK
-eða FRÁVIK, sbr. kröfuskrána <code>krofuskra.csv</code>). Engin nettenging,
+eða FRÁVIK, sbr. gagnaskrána <code>gagnaskra.csv</code>). Engin nettenging,
 engin gagnaöflun. Sjá <a href="LESTU_MIG.txt">LESTU_MIG.txt</a> og
 aðferðaskjalið <a href="ADFERDIR.pdf">ADFERDIR.pdf</a>.</p></div>
 
@@ -68,16 +68,16 @@ mælikvarði Áfram Íslands sýndur til samanburðar.</p>
 <tr><th colspan="2">Skjöl</th></tr>
 <tr><td><a href="LESTU_MIG.txt">LESTU_MIG.txt</a></td><td>Yfirlit og leiðbeiningar</td></tr>
 <tr><td><a href="ADFERDIR.pdf">ADFERDIR.pdf</a></td><td>Aðferðaskjalið: gögn, formúlur og forsendur hverrar myndar, vefslóðir (frumtexti í <a href="ADFERDIR.md">ADFERDIR.md</a>)</td></tr>
-<tr><td><a href="krofuskra.csv">krofuskra.csv</a></td><td>Kröfuskráin: hver tala greinarinnar með heimild og estimand</td></tr>
-<tr><td><a href="checksums_sha256.txt">checksums_sha256.txt</a></td><td>SHA-256-gátsummur allra skráa</td></tr>
+<tr><td><a href="gagnaskra.csv">gagnaskra.csv</a></td><td>Gagnaskráin: hver tala greinarinnar, heimild hennar og hvaða stærð er reiknuð</td></tr>
+<tr><td><a href="checksums_sha256.txt">checksums_sha256.txt</a></td><td>Fingraför (SHA-256-gátsummur) allra skráa — hver sem er getur staðfest að engri skrá hafi verið breytt eftir birtingu</td></tr>
 <tr><th colspan="2">Kóði (Matlab)</th></tr>
 <tr><td><a href="run_all.m">run_all.m</a></td><td>Heildarkeyrslan — ein skipun endurgerir allt</td></tr>
 <tr><td><a href="byggja_gogn.m">byggja_gogn.m</a></td><td>Fryst hrágögn → gogn/gogn.csv</td></tr>
 <tr><td><a href="reikna_nidurstodur.m">reikna_nidurstodur.m</a></td><td>Allir útreikningar → nidurstodur/ + utreikningar.txt (OK/FRÁVIK)</td></tr>
 <tr><td><a href="gera_myndir.m">gera_myndir.m</a></td><td>Teiknar myndirnar þrjár → myndir/</td></tr>
-<tr><td><a href="afkoda_jsonstat.m">afkoda_jsonstat.m</a></td><td>JSON-stat 2.0 afkóðarinn</td></tr>
+<tr><td><a href="afkoda_jsonstat.m">afkoda_jsonstat.m</a></td><td>Les hrá svör vefþjónustanna (Eurostat og Hagstofu) og breytir þeim í töflu til útreikninga</td></tr>
 <tr><th colspan="2">Gögn og niðurstöður</th></tr>
-<tr><td><a href="gogn/gogn.csv">gogn/gogn.csv</a></td><td>Allur reiknigrunnurinn í einni langri töflu (svaedi;tidni;timabil;breyta;gildi)</td></tr>
+<tr><td><a href="gogn/gogn.csv">gogn/gogn.csv</a></td><td>Allur gagnagrunnurinn í einni langri töflu (svaedi;tidni;timabil;breyta;gildi)</td></tr>
 <tr><td><a href="gogn/hra/HEIMILDIR.txt">gogn/hra/</a></td><td>Fryst frumgögn með nákvæmum vefslóðum og sóknardagsetningum (HEIMILDIR.txt)</td></tr>
 <tr><td><a href="nidurstodur/utreikningar.txt">nidurstodur/utreikningar.txt</a></td><td>Hver tala greinarinnar: reiknað gildi, gildi í grein, vikmörk, OK/FRÁVIK</td></tr>
 <tr><td><a href="nidurstodur/">nidurstodur/</a></td><td>Gagnafylki myndanna (CSV)</td></tr>

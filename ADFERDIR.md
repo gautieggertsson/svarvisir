@@ -12,7 +12,7 @@ endurtekur þá kafla þess sem hér skipta máli svo pakkinn standi sjálfstæt
 
 ## 1. Yfirlit: tölur greinarinnar og hvar þær eru reiknaðar
 
-Hver tala greinarinnar á sér línu í kröfuskránni (`krofuskra.csv`) og er
+Hver tala greinarinnar á sér línu í gagnaskránni (`gagnaskra.csv`) og er
 borin saman við endurreiknað gildi í `nidurstodur/utreikningar.txt` með
 stöðunni OK eða FRÁVIK. Yfirlit:
 
@@ -256,7 +256,7 @@ A-breyturnar. Allar vísitölur myndanna eru reiknaðar úr þessum hráu röðu
 Keyrslan er þríþætt: `byggja_gogn.m` (hráskrár → `gogn/gogn.csv`),
 `reikna_nidurstodur.m` (allir útreikningar → `nidurstodur/*.csv` og
 `utreikningar.txt`) og `gera_myndir.m` (→ `myndir/*.png`). Engin
-nettenging. Hver tala kröfuskrárinnar er borin saman við endurreiknað
+nettenging. Hver tala gagnaskrárinnar er borin saman við endurreiknað
 gildi í `utreikningar.txt` með vikmörkum sem svara til námundunar
 birtingarinnar (heilar prósentur á myndum: 0,5; sæti: 0). Myndir
 greinarinnar sjálfrar voru unnar með samsvarandi Python-forritum;

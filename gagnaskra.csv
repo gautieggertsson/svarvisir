@@ -1,4 +1,4 @@
-nr;gildi_i_grein;stadur;lysing;gagnasafn_eda_heimild;estimand;tegund
+nr;gildi_i_grein;stadur;lysing;gagnasafn_eda_heimild;reiknud_staerd;tegund
 K01;2,9/1,6;kafli um hagvöxt;10 ára heildarhagvöxtur IS/ESB sem greinin vitnar í úr greiningu Áfram Íslands (endurreiknað 2,80/1,61);nama_10_gdp CLV_PCH_PRE;einfalt meðaltal árlegra vaxtarhlutfalla 2016-2025;tilvitnun_endurreiknud
 K02;0,86/1,39;kafli um hagvöxt;hagvöxtur á mann 2016-2025 IS/ESB, %/ári;nama_10_pc CLV_PCH_PRE_HAB;einfalt meðaltal árlegra vaxtarhlutfalla;reiknad
 K03;23. af 28;kafli um hagvöxt;sæti Íslands í 10 ára hagvexti á mann, raðað með ríkjum ESB;nama_10_pc;röðun ESB-27 + IS eftir meðaltali, jafntefli á landakóða;reiknad

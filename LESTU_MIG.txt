@@ -30,20 +30,23 @@ INNIHALD
   run_all.m             Heildarkeyrslan: endurgerir allt úr frystu gögnunum.
   byggja_gogn.m         gogn/hra/ -> gogn/gogn.csv (ein löng tafla).
   reikna_nidurstodur.m  Allir útreikningar -> nidurstodur/*.csv ásamt
-                        utreikningar.txt, þar sem hver tala kröfuskrárinnar
-                        (krofuskra.csv) er borin saman við endurreiknað
+                        utreikningar.txt, þar sem hver tala gagnaskrárinnar
+                        (gagnaskra.csv) er borin saman við endurreiknað
                         gildi með stöðunni OK eða FRÁVIK.
   gera_myndir.m         Teiknar myndirnar þrjár -> myndir/*.png.
-  afkoda_jsonstat.m     JSON-stat 2.0 afkóðarinn.
-  krofuskra.csv         Kröfuskráin: hver tala greinarinnar, heimild og
-                        estimand-skilgreining.
+  afkoda_jsonstat.m     Les hrá svör vefþjónustanna (Eurostat og
+                        Hagstofu) og breytir þeim í töflu til útreikninga.
+  gagnaskra.csv         Gagnaskráin: hver tala greinarinnar, heimild
+                        hennar og hvaða stærð er reiknuð.
   gogn/hra/             Fryst frumgögn (Eurostat, Hagstofa Íslands) ásamt
                         HEIMILDIR.txt með nákvæmum vefslóðum og
                         sóknardagsetningum.
   ADFERDIR.pdf          Aðferðaskjalið: gögn, formúlur, forsendur hverrar
                         myndar og vefslóðir á öll frumgögn. Frumtexti í
                         ADFERDIR.md.
-  checksums_sha256.txt  SHA-256-gátsummur allra skráa.
+  checksums_sha256.txt  Fingraför (SHA-256-gátsummur) allra skráa, svo
+                        hver sem er geti staðfest að engri skrá hafi
+                        verið breytt eftir birtingu.
 
 ENDURGERÐ
 

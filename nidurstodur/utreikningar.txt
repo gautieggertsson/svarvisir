@@ -1,4 +1,4 @@
-UTREIKNINGAR — hver tala greinarinnar gegn kröfuskránni (krofuskra.csv)
+UTREIKNINGAR — hver tala greinarinnar gegn gagnaskránni (gagnaskra.csv)
 Inntak: gogn/gogn.csv. Vikmörk talna sem birtast námundaðar í heilum
 prósentum eru 0,5; sæti og talningar 0; tölur með aukastaf 0,005.
 Tölur sem greinin vitnar í (K01) eru bornar saman við eigin endurgerð

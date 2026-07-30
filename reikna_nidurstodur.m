@@ -1,11 +1,11 @@
 %% reikna_nidurstodur.m — allir útreikningar greinarinnar (engin teikning)
 % Les EINGÖNGU gogn/gogn.csv og reiknar gagnafylki myndanna þriggja og
-% hverja tölu í texta greinarinnar (sjá krofuskra.csv):
+% hverja tölu í texta greinarinnar (sjá gagnaskra.csv):
 %   nidurstodur/kaupmattur_fjordungar.csv   Mynd 1: LCI/SVN, 1. ársfj. 2013 = 100
 %   nidurstodur/kaupmattur_2007.csv         Mynd 2: árlegar raðir, 2007 = 100
 %   nidurstodur/kaupmattur_2000.csv         Mynd 3: sömu raðir, 2000 = 100
 %   nidurstodur/hagvoxtur.csv               10 ára hagvöxtur, heild og á mann, röðun
-%   nidurstodur/utreikningar.txt            hver tala kröfuskrárinnar: reiknað gildi
+%   nidurstodur/utreikningar.txt            hver tala gagnaskrárinnar: reiknað gildi
 %                                           á móti grein, vikmörk og OK/FRÁVIK
 % Norðurlönd í ESB eru alls staðar Danmörk, Svíþjóð og Finnland, vegin með
 % fjölda launþega hvers árs — ESB-línan er í reynd vegið meðaltal og því á
@@ -138,7 +138,7 @@ R = skra(R, "K09", "Gvæjana í 2. sæti (tilvitnun í samfélagsmiðlafærslu K
 Rt = sortrows(cell2table(R, 'VariableNames', {'nr','lysing','reiknad','grein','vik','stada'}), 'nr');
 R = table2cell(Rt);
 fid = fopen(fullfile(ut, 'utreikningar.txt'), 'w', 'n', 'UTF-8');
-fprintf(fid, "UTREIKNINGAR — hver tala greinarinnar gegn kröfuskránni (krofuskra.csv)\n");
+fprintf(fid, "UTREIKNINGAR — hver tala greinarinnar gegn gagnaskránni (gagnaskra.csv)\n");
 fprintf(fid, "Inntak: gogn/gogn.csv. Vikmörk talna sem birtast námundaðar í heilum\n");
 fprintf(fid, "prósentum eru 0,5; sæti og talningar 0; tölur með aukastaf 0,005.\n");
 fprintf(fid, "Tölur sem greinin vitnar í (K01) eru bornar saman við eigin endurgerð\n");
