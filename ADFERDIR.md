@@ -143,7 +143,7 @@ aðferðina var liðurinn felldur brott. Brottfellingin hefur lítil áhrif
 þar sem húsnæðiskostnaður fylgir öðru verðlagi — en miklu þar sem húsnæði
 hækkar langt umfram annað.
 
-### 4.2 Verðvísitala einkaneyslu — mælikvarðinn í myndum 2 og 3
+### 4.2 Verðvísitala einkaneyslu — mælikvarðinn í myndum 2 og 3 fyrir ESB-ríki og Ísland
 
 Afleidd verðvísitala einkaneyslu heimila og samtaka sem þjóna heimilum í
 þjóðhagsreikningum: einkaneysla á verðlagi hvers árs deilt með
@@ -156,15 +156,17 @@ leiguígildisaðferð með lagskiptingu, og engir vextir koma inn í
 þessarar verðvísitölu er því evrópska hliðstæðan við að staðvirða
 bandarísk laun með PCE-vísitölunni.
 
-### 4.3 Íslenska vísitala neysluverðs (VNV)
+### 4.3 Íslenska vísitala neysluverðs (VNV) — mælikvarði sem vísað er til í myndatexta og leiðir til sömu niðurstöðu
 
 Vísitala neysluverðs Hagstofunnar (VIS01000, maí 1988 = 100) telur eigið
 húsnæði með — fram til 2024 með notendakostnaðaraðferð (reiknuð
 húsaleiga) og frá 2024 með leiguígildisaðferð. Neysluverðsvísitölur
-einstakra landa eru ekki samræmdar sín á milli og VNV er hér aðeins notuð
-í viðbótarútreikningi fyrir Ísland til glöggvunar (+6 % frá 2007, +26 %
-frá 2000 í stað +3 % og +24 % með verðvísitölu einkaneyslu); ársmeðaltal
-mánaðartalna heilla ára er notað.
+einstakra landa eru ekki samræmdar sín á milli. VNV kemur hvergi inn í
+línur myndanna: allar línurnar, einnig fyrir Ísland, nota verðvísitölu
+einkaneyslu (kafli 4.2). VNV birtist aðeins í einni setningu í
+neðanmálsgrein mynda 2 og 3, til glöggvunar, og leiðir til sömu
+niðurstöðu: hún gæfi Íslandi +6 % frá 2007 og +26 % frá 2000, í stað
++3 % og +24 %. Ársmeðaltal mánaðartalna heilla ára er notað.
 
 ### 4.4 Vægi húsnæðis í útgjöldum heimila
 
