@@ -1,11 +1,12 @@
 %% byggja_gogn.m — byggir gogn/gogn.csv úr frystu frumgögnunum í gogn/hra/
-% Les frystu niðurhölin (Eurostat SDMX-CSV og JSON-stat, Hagstofa px-JSON)
+% Les frystu niðurhölin (Eurostat SDMX-CSV og JSON-stat; Hagstofa px-JSON
+% og JSON-stat 2.0)
 % og skrifar allt í eina langa töflu, gogn/gogn.csv, með fimm dálkum:
 %   svaedi;tidni;timabil;breyta;gildi
 % Engin nettenging; vefslóðir og sóknardagsetningar hráskránna eru í
 % gogn/hra/HEIMILDIR.txt. Ársfjórðungsmeðaltal SVN er reiknað hér úr
 % mánaðartölunum; annað er fært óbreytt.
-% Keyrsla: matlab -batch "byggja_gogn"  (R2022a eða nýrra)
+% Keyrsla: matlab -batch "byggja_gogn"  (MATLAB R2022a eða nýrra)
 
 klukka = tic;
 rot = fileparts(mfilename('fullpath'));

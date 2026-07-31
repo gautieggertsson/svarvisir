@@ -55,8 +55,9 @@ R = bera(R, "K04c", "Mynd 1 og meginmál: Norðurlönd í ESB, %", vN(end)-100, 
 
 %% ---- Myndir 2 og 3: kaupmáttur árslauna á hvern launþega ----
 % Laun (D11) á launþega deilt með einkaneysluverðvísitölu þjóðhagsreikninga
-% (með húsnæði), sama regla á öll lönd; grunnár 2007 (síðasta árið fyrir
-% hrun) og 2000 (fyrsta árið sem sambærileg gögn liggja fyrir). Brotalínan
+% (þ.m.t. reiknuð húsnæðisþjónusta eigenda), sama regla á öll lönd;
+% grunnár 2007 (síðasta árið fyrir hrun) og 2000 (fyrsta árið sem
+% sambærileg gögn liggja fyrir). Brotalínan
 % er mælikvarði Áfram Íslands fyrir Ísland (launakostnaður D1 á vinnustund
 % / SVN); vísitölu neysluverðs-afbrigðið fer í neðanmálsgrein.
 S = struct();
@@ -130,8 +131,6 @@ R = bera(R, "K01b", "heildarhagvöxtur ESB 2016-2025, %/ári (grein vitnar í 1,
 R = bera(R, "K02a", "hagvöxtur á mann ÍS 2016-2025, %/ári", medal10("hagvoxtur_a_mann","IS"), 0.86, 0.005);
 R = bera(R, "K02b", "hagvöxtur á mann ESB 2016-2025, %/ári", q10, 1.39, 0.005);
 R = bera(R, "K03",  "sæti ÍS í hagvexti á mann (af 28)", find(P.kodi == "IS"), 23, 0);
-R = skra(R, "K08", "um fjórðungur útgjalda heimila er húsnæði", ...
-    "vogtöflur VNV, sjá ADFERDIR.pdf", "vogtöflur VNV, sjá ADFERDIR.pdf");
 
 %% ---- Reiknuð húsaleiga: hlutfall af allri einkaneyslu (THJ02103) ----
 % liðurinn sem SVN sleppir: 04.2 Reiknuð húsaleiga sem hlutfall af

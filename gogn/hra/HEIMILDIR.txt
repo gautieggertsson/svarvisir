@@ -2,10 +2,12 @@ FRYST FRUMGÖGN — UPPRUNI OG VEFSLÓÐIR
 
 Allar skrár í þessari möppu eru fryst niðurhöl frá opinberum frumheimildum,
 sótt í júlí 2026. Engin gögn voru slegin inn handvirkt. SHA-256-gátsummur
-allra skráa eru í checksums_sha256.txt í rót pakkans. Skrárnar með heitinu
-estat_*.csv eru á SDMX-CSV-sniði Eurostat (haus á fyrstu línu);
+allra annarra skráa eru í checksums_sha256.txt í rót pakkans. Skrárnar með
+heitinu estat_*.csv eru á SDMX-CSV-sniði Eurostat (haus á fyrstu línu);
 eurostat_*.json-skrárnar eru á JSON-stat 2.0-sniði (afkóðaðar með
-afkoda_jsonstat.m); Hagstofuskráin er svar PxWeb-API-sins (px-JSON).
+afkoda_jsonstat.m). Hagstofuskráin hagstofa_VIS01000_cpi.json er svar á
+px-JSON-sniði en hagstofa_THJ02103_einkaneysla.json er á JSON-stat
+2.0-sniði; báðar koma úr PxWeb-API Hagstofunnar.
 
 EUROSTAT — https://ec.europa.eu/eurostat/api/dissemination/
 Grunnslóð API: .../statistics/1.0/data/<gagnasafn>?format=JSON&lang=EN

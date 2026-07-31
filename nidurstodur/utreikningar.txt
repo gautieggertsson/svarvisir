@@ -26,8 +26,7 @@ K06d   Mynd 3 nmgr.: Ísland m.v. vísitölu neysluverðs, %                    
 K06e   Mynd 3: mælikvarði ÁÍ framlengdur til aldamóta, %                                   98,07           98      0,5 OK
 K07a   meginmál: Ísland undir Norðurlöndum frá 2000 (1 = satt)                                 1            1        0 OK
 K07b   meginmál: Ísland yfir ESB frá 2000 (1 = satt)                                           1            1        0 OK
-K08    um fjórðungur útgjalda heimila er húsnæði                                    vogtöflur VNV, sjá ADFERDIR.pdf vogtöflur VNV, sjá ADFERDIR.pdf        - OK
 K09    Gvæjana í 2. sæti (tilvitnun í samfélagsmiðlafærslu Konráðs)                 tilvitnun, ekki endurreiknað hér tilvitnun, ekki endurreiknað hér        - OK
 K10    reiknuð húsaleiga (04.2) sem hlutfall af einkaneyslu 2025, %                         15,6         15,6     0,05 OK
 --------------------------------------------------------------------------------------------------------------------
-SAMTALS: 23 línur, 23 OK, 0 FRÁVIK.
+SAMTALS: 22 línur, 22 OK, 0 FRÁVIK.

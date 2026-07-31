@@ -1,5 +1,6 @@
 <!doctype html><html lang="is"><head><meta charset="utf-8">
-<title>Svar á Vísi — gagnapakki</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stór orð, lítil rök og ekkert dæmi um ranga tölu — gagnapakki</title>
 <style>
 :root { --blue:#1f5fa8; --red:#c00000; --grey:#555; }
 * { box-sizing:border-box; }
@@ -17,19 +18,20 @@ table { border-collapse:collapse; width:100%; font-size:.9em;
         font-family:Helvetica,Arial,sans-serif; }
 th, td { border:1px solid #ddd; padding:6px 9px; text-align:left; }
 th { background:#f0f3f8; }
+td { overflow-wrap:anywhere; }
 a { color:var(--blue); }
 code, pre { font-family:Menlo,monospace; font-size:.85em; background:#f4f4f4; }
 pre { padding:12px; overflow-x:auto; border:1px solid #e5e5e5; }
 img { max-width:100%; border:1px solid #ddd; }
 footer { text-align:center; color:#999; font-size:.8em; margin:40px 0; }
 </style></head><body>
-<header><h1>Svar á Vísi: myndirnar þrjár og tölur greinarinnar</h1>
+<header><h1>Stór orð, lítil rök og ekkert dæmi um ranga tölu</h1>
 <p>Opinber gagna- og endurgerðarpakki · Gauti B. Eggertsson · júlí 2026</p></header>
 <main>
 <div class="card"><h2>Hvað er þetta?</h2>
-<p>Þessi pakki endurgerir <b>myndirnar þrjár og hverja tölu</b> í svargrein
-höfundar á Vísi (júlí 2026) úr frystum frumgögnum Eurostat og Hagstofu
-Íslands — með einni skipun í Matlab:</p>
+<p>Þessi pakki endurgerir <b>myndirnar þrjár og hverja tölu</b> í svargreininni
+„Stór orð, lítil rök og ekkert dæmi um ranga tölu“ (Vísir, júlí 2026) úr
+frystum frumgögnum Eurostat og Hagstofu Íslands — með einni skipun í MATLAB:</p>
 <pre>run_all</pre>
 <p>Keyrslan byggir gagnagrunninn (<code>gogn/gogn.csv</code>) úr frystu
 hráskránum, reiknar niðurstöðutöflurnar í <code>nidurstodur/</code>, teiknar
@@ -48,7 +50,7 @@ aðferðaskjalið <a href="ADFERDIR.pdf">ADFERDIR.pdf</a>.</p></div>
 <tr><td>Mynd 1: 68% / 8% / 6% (2013–2025)</td><td>+67 / +8 / +6</td><td>Eurostat lc_lci_r2_q, prc_hicp_midx</td></tr>
 <tr><td>Mynd 2: +3% ÍS / +15% ESB / +12% Norðurlönd (2007–2025)</td><td>+3 / +15 / +12</td><td>Eurostat nama_10_gdp, nama_10_a10_e</td></tr>
 <tr><td>Mynd 3: +24% ÍS / +19% ESB / +27% Norðurlönd (2000–2025); mælikvarði ÁÍ framlengdur +98%</td><td>+24 / +19 / +27 / +98</td><td>sömu raðir</td></tr>
-<tr><td>Reiknuð húsaleiga (liðurinn sem SVN sleppir) um 15,6% af einkaneyslu 2025</td><td>15,60</td><td>Hagstofa THJ02103</td></tr>
+<tr><td>Reiknuð húsaleiga: um 15% af allri einkaneyslu undanfarin ár</td><td>15,6% árið 2025 (bráðabirgðatala; 14–16% undanfarin ár)</td><td>Hagstofa THJ02103</td></tr>
 </table></div>
 
 <div class="card"><h2>Myndirnar þrjár</h2>
@@ -57,7 +59,8 @@ aðferðaskjalið <a href="ADFERDIR.pdf">ADFERDIR.pdf</a>.</p></div>
 Norðurlönd í ESB: Danmörk, Svíþjóð og Finnland, vegin með fjölda launþega.</p>
 <p><img src="myndir/mynd1_kaupmattur_afram_island.png" alt="Mynd 1"></p>
 <p><b>Mynd 2:</b> kaupmáttur árslauna á hvern launþega, raunvirtur með
-einkaneysluverðvísitölu þjóðhagsreikninga (með húsnæði), 2007 = 100;
+einkaneysluverðvísitölu þjóðhagsreikninga sem tekur reiknaða
+húsnæðisþjónustu eigenda með, 2007 = 100;
 mælikvarði Áfram Íslands sýndur til samanburðar.</p>
 <p><img src="myndir/mynd2_kaupmattur_2007.png" alt="Mynd 2"></p>
 <p><b>Mynd 3:</b> sami mælikvarði frá aldamótum, 2000 = 100; mælikvarði
@@ -70,19 +73,25 @@ mælikvarði Áfram Íslands sýndur til samanburðar.</p>
 <tr><td><a href="LESTU_MIG.txt">LESTU_MIG.txt</a></td><td>Yfirlit og leiðbeiningar</td></tr>
 <tr><td><a href="ADFERDIR.pdf">ADFERDIR.pdf</a></td><td>Aðferðaskjalið: gögn, formúlur og forsendur hverrar myndar, vefslóðir (frumtexti í <a href="ADFERDIR.md">ADFERDIR.md</a>)</td></tr>
 <tr><td><a href="gagnaskra.csv">gagnaskra.csv</a></td><td>Gagnaskráin: hver tala greinarinnar, heimild hennar og hvaða stærð er reiknuð</td></tr>
-<tr><td><a href="checksums_sha256.txt">checksums_sha256.txt</a></td><td>Fingraför (SHA-256-gátsummur) allra skráa — hver sem er getur staðfest að engri skrá hafi verið breytt eftir birtingu</td></tr>
-<tr><th colspan="2">Kóði (Matlab)</th></tr>
+<tr><td><a href="checksums_sha256.txt">checksums_sha256.txt</a></td><td>Fingraför (SHA-256-gátsummur) allra annarra skráa útgefna pakkans; staðfestið þær áður en <code>run_all</code> er keyrt</td></tr>
+<tr><th colspan="2">Kóði (MATLAB)</th></tr>
 <tr><td><a href="run_all.m">run_all.m</a></td><td>Heildarkeyrslan — ein skipun endurgerir allt</td></tr>
 <tr><td><a href="byggja_gogn.m">byggja_gogn.m</a></td><td>Fryst hrágögn → gogn/gogn.csv</td></tr>
 <tr><td><a href="reikna_nidurstodur.m">reikna_nidurstodur.m</a></td><td>Allir útreikningar → nidurstodur/ + utreikningar.txt (OK/FRÁVIK)</td></tr>
 <tr><td><a href="gera_myndir.m">gera_myndir.m</a></td><td>Teiknar myndirnar þrjár → myndir/</td></tr>
-<tr><td><a href="afkoda_jsonstat.m">afkoda_jsonstat.m</a></td><td>Les hrá svör vefþjónustanna (Eurostat og Hagstofu) og breytir þeim í töflu til útreikninga</td></tr>
+<tr><td><a href="afkoda_jsonstat.m">afkoda_jsonstat.m</a></td><td>Afkóðar JSON-stat 2.0-svör Eurostat og Hagstofu fyrir útreikningana</td></tr>
 <tr><th colspan="2">Gögn og niðurstöður</th></tr>
 <tr><td><a href="gogn/gogn.csv">gogn/gogn.csv</a></td><td>Allur gagnagrunnurinn í einni langri töflu (svaedi;tidni;timabil;breyta;gildi)</td></tr>
-<tr><td><a href="gogn/hra/HEIMILDIR.txt">gogn/hra/</a></td><td>Fryst frumgögn með nákvæmum vefslóðum og sóknardagsetningum (HEIMILDIR.txt)</td></tr>
+<tr><td><a href="gogn/hra/HEIMILDIR.txt">gogn/hra/HEIMILDIR.txt</a></td><td>Skrá yfir fryst frumgögn með nákvæmum vefslóðum og sóknardagsetningum</td></tr>
 <tr><td><a href="nidurstodur/utreikningar.txt">nidurstodur/utreikningar.txt</a></td><td>Hver tala greinarinnar: reiknað gildi, gildi í grein, vikmörk, OK/FRÁVIK</td></tr>
-<tr><td><a href="nidurstodur/">nidurstodur/</a></td><td>Gagnafylki myndanna (CSV)</td></tr>
-<tr><td><a href="myndir/">myndir/</a></td><td>Myndirnar þrjár (PNG, útkoma Matlab-keyrslunnar)</td></tr>
+<tr><td><a href="nidurstodur/hagvoxtur.csv">nidurstodur/hagvoxtur.csv</a></td><td>Hagvöxtur, hagvöxtur á mann og röðun ríkjanna</td></tr>
+<tr><td><a href="nidurstodur/kaupmattur_fjordungar.csv">nidurstodur/kaupmattur_fjordungar.csv</a></td><td>Gagnafylki Myndar 1</td></tr>
+<tr><td><a href="nidurstodur/kaupmattur_2007.csv">nidurstodur/kaupmattur_2007.csv</a></td><td>Gagnafylki Myndar 2</td></tr>
+<tr><td><a href="nidurstodur/kaupmattur_2000.csv">nidurstodur/kaupmattur_2000.csv</a></td><td>Gagnafylki Myndar 3</td></tr>
+<tr><td><a href="nidurstodur/reiknud_husaleiga.csv">nidurstodur/reiknud_husaleiga.csv</a></td><td>Reiknuð húsaleiga sem hlutfall allrar einkaneyslu</td></tr>
+<tr><td><a href="myndir/mynd1_kaupmattur_afram_island.png">myndir/mynd1_kaupmattur_afram_island.png</a></td><td>Mynd 1 (PNG, útkoma MATLAB-keyrslunnar)</td></tr>
+<tr><td><a href="myndir/mynd2_kaupmattur_2007.png">myndir/mynd2_kaupmattur_2007.png</a></td><td>Mynd 2 (PNG, útkoma MATLAB-keyrslunnar)</td></tr>
+<tr><td><a href="myndir/mynd3_kaupmattur_2000.png">myndir/mynd3_kaupmattur_2000.png</a></td><td>Mynd 3 (PNG, útkoma MATLAB-keyrslunnar)</td></tr>
 </table></div>
 </main>
 <footer>Öll gögn frá Eurostat og Hagstofu Íslands, fryst í júlí 2026 ·

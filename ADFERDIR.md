@@ -1,12 +1,13 @@
-# Svar á Vísi: aðferðir og útreikningar
+# Stór orð, lítil rök og ekkert dæmi um ranga tölu — aðferðir og útreikningar
 
 **Höfundur:** Gauti B. Eggertsson.
 **Gögn sótt:** 12.–30. júlí 2026 (fryst afrit fylgja í `gogn/hra/`).
 **Efni:** Nákvæm lýsing á gögnum og útreikningum að baki myndunum þremur og
-hverri tölu í svargrein höfundar á Vísi (júlí 2026), ásamt Matlab-kóða sem
-endurgerir allt með einni skipun (`run_all`). Skjalið byggir á aðferðaskjali
-fyrri greinar um kaupmátt launa (gautieggertsson.github.io/kaupmattur) og
-endurtekur þá kafla þess sem hér skipta máli svo pakkinn standi sjálfstætt.
+hverri tölu í svargreininni „Stór orð, lítil rök og ekkert dæmi um ranga
+tölu“ (Vísir, júlí 2026), ásamt MATLAB-kóða sem endurgerir allt með einni
+skipun (`run_all`). Skjalið byggir á aðferðaskjali fyrri greinar um kaupmátt
+launa (gautieggertsson.github.io/kaupmattur) og endurtekur þá kafla þess sem
+hér skipta máli svo pakkinn standi sjálfstætt.
 
 ---
 
@@ -25,8 +26,7 @@ stöðunni OK eða FRÁVIK. Yfirlit:
 | +3 % / +15 % / +12 % (2007–2025; nmgr.: +63 %, +6 %) | Mynd 2 | `kaupmattur_2007.csv` |
 | +24 % / +19 % / +27 % (2000–2025; mælikvarði ÁÍ framlengdur +98 %; nmgr.: +26 %) | Mynd 3 | `kaupmattur_2000.csv` |
 | „heldur hægar en á Norðurlöndunum … aðeins hraðar en í ESB í heild“ | meginmál | sama |
-| „um fjórðungur kostnaðar heimila er húsnæðiskostnaður“ | kafli um kaupmátt | heimildartilvísun (kafli 4.5) |
-| reiknuð húsaleiga (04.2) um 15,6 % af einkaneyslu 2025 | kafli um kaupmátt (verðvísitölur) | `reiknud_husaleiga.csv` (kafli 4.4) |
+| reiknuð húsaleiga: um 15 % af allri einkaneyslu undanfarin ár (15,6 % árið 2025, bráðabirgðatala) | kafli um kaupmátt (verðvísitölur) | `reiknud_husaleiga.csv` (kafli 4.4) |
 | Gvæjana í 2. sæti | kafli Chutzpa | bein tilvitnun, ekki endurreiknuð |
 
 ## 2. Hagvöxtur og hagvöxtur á mann
@@ -84,18 +84,17 @@ gjaldmiðilsins út; ekkert gengi kemur við sögu.
 Valið á hverjum lið fylgir röksemdafærslu greinarinnar um hvað þurfi til
 að mæla kaupmátt:
 
-1. **Verðvísitala sem tekur húsnæðiskostnað með.** Um fjórðungur
-   útgjalda heimila er húsnæðiskostnaður (kafli 4.5), og liðurinn sem
-   SVN sleppir — reiknuð húsaleiga — er einn og sér um 15,6 % af allri
-   einkaneyslu (kafli 4.4). Verðvísitala
-   einkaneyslu í þjóðhagsreikningum telur húsnæðisþjónustu eigenda með
-   sem reiknaða húsaleigu, og umgjörðin um matið er samræmd og lögbundin
-   á ESB-vísu (ESA 2010 og reglugerð (EB) nr. 1722/2005); hún er því
-   stöðluð og samanburðarhæf milli allra landanna. Bandaríska hliðstæðan
-   er PCE-verðvísitalan, sá verðbólgumælikvarði sem bandaríski
-   seðlabankinn styðst við. Samræmda vísitala neysluverðs (SVN/HICP)
-   undanskilur á hinn bóginn húsnæðisþjónustu eigenda (sjá kafla 4.1) og
-   þess vegna er hún ekki notuð í myndum 2 og 3.
+1. **Verðvísitala sem tekur reiknaða húsnæðisþjónustu eigenda með.**
+   SVN/HICP sleppir verðþróun reiknaðrar húsaleigu vegna eigin húsnæðis.
+   Sá liður hefur numið um 15 % af allri einkaneyslu undanfarin ár og var
+   15,6 % árið 2025 (kafli 4.4). Verðvísitala einkaneyslu í
+   þjóðhagsreikningum telur húsnæðisþjónustu eigenda með sem reiknaða
+   húsaleigu, og umgjörðin um matið er samræmd og lögbundin á ESB-vísu
+   (ESA 2010 og reglugerð (EB) nr. 1722/2005); hún er því stöðluð og
+   samanburðarhæf milli allra landanna. Bandaríska hliðstæðan er
+   PCE-verðvísitalan, sá verðbólgumælikvarði sem bandaríski seðlabankinn
+   styðst við. SVN/HICP undanskilur á hinn bóginn húsnæðisþjónustu
+   eigenda (sjá kafla 4.1) og þess vegna er hún ekki notuð í myndum 2 og 3.
 2. **Árslaun á hvern launþega, ekki laun á tíma.** Laun D11 á hvern
    launþega mæla heildartekjur meðallaunamannsins yfir árið — það sem
    endar í launaumslaginu — og eru ónæm fyrir breytingum og mæliskekkjum
@@ -143,8 +142,8 @@ húsnæðisþjónusta þeirra sem búa í eigin húsnæði er **undanskilin**:
 verðmæti hennar þyrfti að áætla, og þegar SVN var hönnuð notuðu
 aðildarríkin ósamrýmanlegar reikniaðferðir; í stað þess að samræma
 aðferðina var liðurinn felldur brott. Brottfellingin hefur lítil áhrif
-þar sem húsnæðiskostnaður fylgir öðru verðlagi — en miklu þar sem húsnæði
-hækkar langt umfram annað.
+þar sem verð á reiknaðri húsnæðisþjónustu eigenda fylgir öðru verðlagi —
+en miklu þar sem það hækkar langt umfram annað.
 
 ### 4.2 Verðvísitala einkaneyslu — mælikvarðinn í myndum 2 og 3 fyrir ESB-ríki og Ísland
 
@@ -176,7 +175,7 @@ niðurstöðu: hún gæfi Íslandi +6 % frá 2007 og +26 % frá 2000, í stað
 Liðurinn sem SVN undanskilur er húsnæðisþjónusta þeirra sem búa í eigin
 húsnæði — í einkaneyslu þjóðhagsreikninga heitir hann *04.2 Reiknuð
 húsaleiga*. Samkvæmt einkaneyslutöflu Hagstofunnar (THJ02103, verðlag
-hvers árs) nam sá liður **um 15,6 % af allri einkaneyslu árið 2025**
+hvers árs) nam sá liður **15,6 % af allri einkaneyslu árið 2025**
 (bráðabirgðatölur; hlutfallið hefur verið á bilinu 14–16 % undanfarin ár:
 14,4 % árið 2013, 14,3 % árið 2023, 15,2 % árið 2024). Nefnarinn, *Alls*,
 er einkaneysla heimila og samtaka sem þjóna heimilum — sama
@@ -185,14 +184,6 @@ Athugið að þetta er ekki allur húsnæðisflokkurinn 04 (sem einnig telur
 greidda húsaleigu, viðhald, rafmagn og hita og er allur inni í SVN nema
 04.2), heldur aðeins reiknaða húsaleigan sjálf. Útreikningurinn er í
 `nidurstodur/reiknud_husaleiga.csv`.
-
-### 4.5 Vægi húsnæðis í útgjöldum heimila
-
-Fullyrðing greinarinnar um að um fjórðungur kostnaðar heimila sé
-húsnæðiskostnaður styðst við vogtöflur Hagstofunnar: húsnæðisliður
-vísitölu neysluverðs (þ.m.t. reiknuð húsaleiga) hefur undanfarin ár vegið
-um fjórðung til þriðjung körfunnar — „um fjórðungur“ er því varfærið
-orðalag. Þessi tala er heimildartilvísun, ekki endurreiknuð í pakkanum.
 
 ## 5. Launaraðirnar
 
@@ -269,20 +260,22 @@ Svæðin í launa- og verðröðunum eru fimm: Ísland, EU27_2020, Danmörk,
 Svíþjóð og Finnland; hagvaxtarraðirnar ná yfir ESB-ríkin 27, Ísland og
 ESB-samtöluna, 2005–2025. Mynd 1 notar Q-breyturnar tvær; myndir 2 og 3
 A-breyturnar. Allar vísitölur myndanna eru reiknaðar úr þessum hráu röðum
-í Matlab-kóðanum.
+í MATLAB-kóðanum.
 
 ## 8. Endurgerð
 
-Í Matlab (R2022a eða nýrra) skal fara í rót pakkans og keyra `run_all`.
+Í MATLAB (R2022a eða nýrra) skal fara í rót pakkans og keyra `run_all`.
 Keyrslan er þríþætt: `byggja_gogn.m` (hráskrár → `gogn/gogn.csv`),
 `reikna_nidurstodur.m` (allir útreikningar → `nidurstodur/*.csv` og
 `utreikningar.txt`) og `gera_myndir.m` (→ `myndir/*.png`). Engin
 nettenging. Hver tala gagnaskrárinnar er borin saman við endurreiknað
 gildi í `utreikningar.txt` með vikmörkum sem svara til námundunar
-birtingarinnar (heilar prósentur á myndum: 0,5; sæti: 0). Myndir
-greinarinnar sjálfrar voru unnar með samsvarandi Python-forritum;
-Matlab-endurgerðin skilar sömu tölum innan námundunar en er ekki eins
-niður í hvern bita.
+birtingarinnar (heilar prósentur á myndum: 0,5; sæti: 0). Töluskrárnar
+endurgerast niður í hvern bita. Myndir greinarinnar sjálfrar voru unnar
+með samsvarandi Python-forritum; MATLAB-endurgerðin skilar sömu tölum og
+sömu myndrænu niðurstöðu, en PNG-gátsummur geta breyst vegna lýsigagna.
+SHA-256-gátsummurnar staðfesta því óbreyttan útgáfupakka og skulu prófaðar
+áður en `run_all` er keyrt.
 
 ## 9. Fyrirvarar
 
@@ -293,9 +286,10 @@ niður í hvern bita.
   (EA20) gæfi lægri tölu. Norðurlandatalan er ESB-ríkin þrjú vegin með
   fjölda launþega; óvegið eða með Noregi (utan ESB) fengjust aðrar tölur
   af sömu stærðargráðu.
-* Verðvísitala einkaneyslu er afleidd vísitala (breytilegar vogir); hún
-  er engu að síður eini verðmælikvarðinn sem tekur húsnæði með og er
-  reiknaður eftir sameiginlegri, lögbundinni aðferð í öllum löndunum.
+* Verðvísitala einkaneyslu er afleidd vísitala (breytilegar vogir); af
+  þeim mælikvörðum sem hér eru bornir saman er hún sú sem tekur reiknaða
+  húsnæðisþjónustu eigenda með og er reiknuð eftir sameiginlegri,
+  lögbundinni aðferð í öllum löndunum.
 * Laun á launþega endurspegla raunverulegt vinnuafl hvers árs; samsetning
   þess hefur breyst mishratt milli landa.
 * Hagvaxtarraðirnar voru sóttar 12. júlí 2026; síðari endurskoðanir
